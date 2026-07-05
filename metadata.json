@@ -1,0 +1,6 @@
+{
+  "name": "Jurnal Trading",
+  "description": "Aplikasi jurnal trading profesional dengan kemampuan unggah Excel, analitik statistik, pelacakan performa, dan manajemen transaksi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
